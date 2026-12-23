@@ -1,0 +1,21 @@
+# WordPress runtime / credentials (never commit)
+wp-config.php
+wp-config-local.php
+.env
+.env.*
+!.env.example
+*.sql
+*.sql.gz
+*.log
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/debug.log
+wp-content/backups/
+# Build and workstation output
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+*.zip
+*.bundle
